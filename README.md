@@ -1,5 +1,7 @@
 # News & Updates
 
+12.29.2026: Some packages were updated including a MS Vulnerable package. 
+
 11.14.2026: I renamed all the enums to .NET (capitalized) for TargetFrameworkEnum. Sorry for breaking this,
 it has bothered me for years.
 
