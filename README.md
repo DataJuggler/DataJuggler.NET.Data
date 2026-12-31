@@ -1,5 +1,16 @@
 # News & Updates
 
+12.31.2026 v11.1.0: BigInt support. SQL Server bigint columns now generate long properties in CSharpClassWriter.ConvertDataType,
+DataRow.IsNumericDataType and StaticIsNumericDataType now treat BigInt as numeric, and DataField.ConvertDataType maps "bigint" to BigInt.
+StoredProcedure.cs now uses Microsoft.Data.SqlClient instead of the old System.Data.SqlClient. This version was compared
+against DataJuggler.Net (the .NET Framework version) and both now have the same BigInt support.
+
+Correction: The 10.10.2026 entry said CSharpClassWriter.ConvertDataType writes decimal for Decimal and Currency (money)
+fields and long for BigInt. That was true for one day. On 10.11.2026 I restored CSharpClassWriter from the .NET Framework
+version, which did not have those changes, so they were lost. This release puts them back. Decimal and Currency (money)
+fields now write decimal properties again, and DataTier.Net reads them with DataHelper.ParseDecimal. Lesson learned:
+leave better notes before restoring a class.
+
 12.29.2026: Some packages were updated including a MS Vulnerable package. 
 
 11.14.2026: I renamed all the enums to .NET (capitalized) for TargetFrameworkEnum. Sorry for breaking this,

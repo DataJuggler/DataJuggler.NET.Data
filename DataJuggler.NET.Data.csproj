@@ -5,8 +5,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <Authors>Data Juggler</Authors>
     <Company>Data Juggler</Company>
-	<PackageReadmeFile>Readme.md</PackageReadmeFile>
-    <Description>This class is for .NET10 and is a port of DataJuggler.Net for the .Net Framework, which is used by DataTier.Net and DB Compare to read SQL Server database schema and code generate stored procedure
+    <Description>This class is for .NET 10 and later and is a port of DataJuggler.Net for the .Net Framework, which is used by DataTier.Net and DB Compare to read SQL Server database schema and code generate stored procedure
 driven data tiers. This class is a replacement for DataJuggler.NET5 - DataJuggler.NET9. All future work will be on this
 project.
 
@@ -17,12 +16,13 @@ The two main classes are:
 SQLDatabaseConnector - A wrapper for SqlDatabaseConnection that reads database schema.
 
 CSharpClassWriter - A class that is useful in code generating C# classes.</Description>
-    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
-    <PackageProjectUrl>https://github.com/DataJuggler/DataJuggler.Net6</PackageProjectUrl>
-    <Version>11.0.3</Version>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>DataJuggler.png</PackageIcon>
+    <PackageProjectUrl>https://github.com/DataJuggler/DataJuggler.NET.Data</PackageProjectUrl>
+    <Version>11.1.0</Version>
     <Copyright>Data Juggler - Corby Nichols</Copyright>
     <RepositoryType>Git Hub</RepositoryType>
-    <RepositoryUrl>https://github.com/DataJuggler/DataJuggler.Net6.git</RepositoryUrl>
+    <RepositoryUrl>https://github.com/DataJuggler/DataJuggler.NET.Data.git</RepositoryUrl>
     <PackageTags>C#, SQL Server, DataTier.Net, DataJuggler.Net</PackageTags>
     <PackageReleaseNotes>
 		11.19.2024: This project has been updated to .NET9
@@ -134,18 +134,11 @@ CSharpClassWriter - A class that is useful in code generating C# classes.</Descr
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
 
-  <ItemGroup>   
-    <None Include="LICENSE.txt">
-      <Pack>True</Pack>
-      <PackagePath></PackagePath>
-    </None>
-  </ItemGroup>
-
   <ItemGroup>    
-    <None Update="lib\ReadMe.md">
-      <PackagePath>\</PackagePath>
+    <None Include="DataJuggler.png">
       <Pack>True</Pack>
-    </None>    
+      <PackagePath>\</PackagePath>
+    </None>
     <None Update="ReadMe.md">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>

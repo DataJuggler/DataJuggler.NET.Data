@@ -310,6 +310,8 @@ namespace DataJuggler.NET.Data
 						return true;
                     case DataManager.DataTypeEnum.Integer:
 						return true;
+                    case DataManager.DataTypeEnum.BigInt:
+						return true;
                     case DataManager.DataTypeEnum.Percentage:
 						return true;
 				}
@@ -331,6 +333,8 @@ namespace DataJuggler.NET.Data
                     case DataManager.DataTypeEnum.Double:
 						return true;
                     case DataManager.DataTypeEnum.Integer:
+						return true;
+                    case DataManager.DataTypeEnum.BigInt:
 						return true;
                     case DataManager.DataTypeEnum.Percentage:
 						return true;

@@ -198,6 +198,8 @@ namespace DataJuggler.NET.Data
                                 return DataManager.DataTypeEnum.Double;
 							case "integer":
                                 return DataManager.DataTypeEnum.Integer;
+							case "bigint":
+                                return DataManager.DataTypeEnum.BigInt;
 							case "percentage":
                                 return DataManager.DataTypeEnum.Percentage;
 							case "string": // String, Memo, Text

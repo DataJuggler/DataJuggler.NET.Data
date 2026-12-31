@@ -343,13 +343,28 @@ namespace DataJuggler.NET.Data
                             // required
                             break;
 
+                        case DataManager.DataTypeEnum.BigInt:
+
+                            // set Data type to long
+                            dataType = "long";
+
+                            // required
+                            break;
+
                         case DataManager.DataTypeEnum.Percentage:
                         case DataManager.DataTypeEnum.Double:
-                        case DataManager.DataTypeEnum.Currency:
-                        case DataManager.DataTypeEnum.Decimal:
 
                             // set dataType to double
                             dataType = "double";
+
+                            // required
+                            break;
+
+                        case DataManager.DataTypeEnum.Currency:
+                        case DataManager.DataTypeEnum.Decimal:
+
+                            // set dataType to decimal (money, decimal and numeric columns)
+                            dataType = "decimal";
 
                             // required
                             break;
