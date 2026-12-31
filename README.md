@@ -1,5 +1,8 @@
 # News & Updates
 
+12.31.2026 v11.2.0: This project now targets both .NET 10 and .NET 11. DataJuggler.UltimateHelper and
+DataJuggler.Cryptography were both updated to 11.1.0, which also target both. There are no code changes in this version.
+
 12.31.2026 v11.1.0: BigInt support. SQL Server bigint columns now generate long properties in CSharpClassWriter.ConvertDataType,
 DataRow.IsNumericDataType and StaticIsNumericDataType now treat BigInt as numeric, and DataField.ConvertDataType maps "bigint" to BigInt.
 StoredProcedure.cs now uses Microsoft.Data.SqlClient instead of the old System.Data.SqlClient. This version was compared

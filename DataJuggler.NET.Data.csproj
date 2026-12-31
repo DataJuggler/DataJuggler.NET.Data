@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	<TargetFramework>net11.0</TargetFramework>
+	<TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <Authors>Data Juggler</Authors>
     <Company>Data Juggler</Company>
@@ -19,7 +19,7 @@ CSharpClassWriter - A class that is useful in code generating C# classes.</Descr
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>DataJuggler.png</PackageIcon>
     <PackageProjectUrl>https://github.com/DataJuggler/DataJuggler.NET.Data</PackageProjectUrl>
-    <Version>11.1.0</Version>
+    <Version>11.2.0</Version>
     <Copyright>Data Juggler - Corby Nichols</Copyright>
     <RepositoryType>Git Hub</RepositoryType>
     <RepositoryUrl>https://github.com/DataJuggler/DataJuggler.NET.Data.git</RepositoryUrl>
@@ -126,8 +126,8 @@ CSharpClassWriter - A class that is useful in code generating C# classes.</Descr
   </ItemGroup>
 
   <ItemGroup>    
-    <PackageReference Include="DataJuggler.Cryptography" Version="11.0.1" />    
-    <PackageReference Include="DataJuggler.UltimateHelper" Version="11.0.0" />    
+    <PackageReference Include="DataJuggler.Cryptography" Version="11.1.0" />    
+    <PackageReference Include="DataJuggler.UltimateHelper" Version="11.1.0" />    
     <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />    
     <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />    
     <PackageReference Include="Microsoft.Identity.Client" Version="4.94.0" />    
@@ -139,7 +139,7 @@ CSharpClassWriter - A class that is useful in code generating C# classes.</Descr
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
-    <None Update="ReadMe.md">
+    <None Include="README.md">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
