@@ -19,12 +19,14 @@ CSharpClassWriter - A class that is useful in code generating C# classes.</Descr
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>DataJuggler.png</PackageIcon>
     <PackageProjectUrl>https://github.com/DataJuggler/DataJuggler.NET.Data</PackageProjectUrl>
-    <Version>11.2.0</Version>
+    <Version>11.2.1</Version>
     <Copyright>Data Juggler - Corby Nichols</Copyright>
     <RepositoryType>Git Hub</RepositoryType>
     <RepositoryUrl>https://github.com/DataJuggler/DataJuggler.NET.Data.git</RepositoryUrl>
     <PackageTags>C#, SQL Server, DataTier.Net, DataJuggler.Net</PackageTags>
     <PackageReleaseNotes>
+		1.1.2027: v11.2.1: CSharpClassWriter writes DateTime? for date columns that allow nulls, the same as DataJuggler.Net.
+
 		11.19.2024: This project has been updated to .NET9
 
 		11.20.2023: DataJuggler.UltimateHelper was updated.

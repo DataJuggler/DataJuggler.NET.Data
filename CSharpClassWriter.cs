@@ -371,8 +371,25 @@ namespace DataJuggler.NET.Data
 
                         case DataManager.DataTypeEnum.DateTime:
 
-                            // set dataType to DateTime
-                            dataType = "DateTime";
+                            // if this field is nullable
+                            if (field.IsNullable)
+                            {
+                                // set dataType to DateTime?
+                                dataType = "DateTime?";
+                            }
+                            else
+                            {
+                                // set dataType to DateTime
+                                dataType = "DateTime";
+                            }
+
+                            // required
+                            break;
+
+                        case DataManager.DataTypeEnum.DateTimeNullable:
+
+                            // set dataType to DateTime?
+                            dataType = "DateTime?";
 
                             // required
                             break;
